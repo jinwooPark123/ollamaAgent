@@ -1,0 +1,20 @@
+# Environments
+venv/
+env/
+.env
+
+# Python Cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Temporary & Debugging Files
+debug_*.py
+test_req.py
+*.log
+implementation_plan.md.resolved
+
+# IDE
+.vscode/
+.idea/
